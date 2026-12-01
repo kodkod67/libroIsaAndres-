@@ -1,4 +1,4 @@
-# El mapa de nuestros quizá — Isa & Andrés
+# El mapa de nuestros amor — Isa & Andrés
 
 Una página estática tipo libro, hecha en HTML, CSS y JavaScript. Está preparada para publicarse con GitHub Pages.
 
