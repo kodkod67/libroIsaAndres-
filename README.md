@@ -1,5 +1,3 @@
-# libroIsaAndres-
-
 # ✨ El mapa de nuestra historia 
 ### ♡ Isa & Andrés
 
