@@ -1,23 +1,25 @@
-# El mapa de nuestros amor — Isa & Andrés
+# 🌻 El mapa del amor I & A
 
-Una página estática tipo libro, hecha en HTML, CSS y JavaScript. Está preparada para publicarse con GitHub Pages.
+Un pequeño universo de sueños, viajes y locuras que Isa y Andrés quieren vivir juntos. Hecho con cariño por **tu loco Andrés**. ♡
 
-## Publicar en GitHub Pages
+## 🌷 ¿Qué encontrarás?
+- Sueños y destinos por descubrir, como Santorini.
+- Planes sencillos para compartir.
+- Una promesa futbolera: conocer a Jude Bellingham (¡se hará, aunque tu loco tenga que ingeniárselas! 😂).
+- **Cosas locas por hacer con tu loco:** cita en una cascada, salto bungee en pareja, rafting, canopy, escalada, karts y más aventuras.
+- Girasoles y flores cayendo suavemente mientras recorres la página.
+- Animaciones de entrada, elementos flotantes y barra de progreso.
 
-1. Entra a GitHub y crea un repositorio nuevo, por ejemplo `el-mapa-de-nuestros-quiza`.
-2. Sube los archivos `index.html`, `style.css` y `script.js` (también puedes subir este README).
-3. En el repositorio, abre **Settings → Pages**.
-4. En **Build and deployment**, selecciona **Deploy from a branch**.
-5. Elige la rama `main` y la carpeta `/ (root)`, y pulsa **Save**.
-6. Espera a que GitHub Pages publique el sitio. La dirección aparecerá en esa misma sección.
+## 🚀 Publicar con GitHub Pages
+1. Abre **Settings → Pages** en tu repositorio.
+2. En **Build and deployment**, elige **Deploy from a branch**.
+3. Selecciona la rama `main` (o `principal`, si ese es el nombre de tu rama).
+4. Selecciona la carpeta **/(root)**.
+5. Pulsa **Save** y espera a que GitHub publique el sitio.
 
-## Personalización
+> Los archivos `index.html`, `style.css` y `script.js` deben estar en la raíz del repositorio.
 
-- Edita los textos en `index.html`.
-- Cambia colores y estilos en `style.css`.
-- La lista de checks y las notas se guardan en el navegador del dispositivo mediante `localStorage`; no se sincronizan entre dispositivos.
-- La página usa una fuente de Google Fonts como mejora visual; si no hay conexión, utilizará fuentes alternativas.
+## 💌
+Que este mapa siga creciendo con cada aventura, cada risa y cada sueño cumplido.
 
-## Importante sobre privacidad
-
-GitHub Pages en un repositorio público deja la página accesible para cualquiera que tenga el enlace y pueda encontrarla. No subas conversaciones privadas, números, direcciones, fotos íntimas ni información sensible. Si quieres que sea solo para Isa, comparte el enlace de forma discreta, pero recuerda que el sitio no tiene contraseña.
+**Isa & Andrés — I & A** 🌻

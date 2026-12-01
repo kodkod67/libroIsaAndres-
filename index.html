@@ -3,166 +3,118 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f6efe5">
-  <title>El mapa de nuestros quizá — Isa & Andrés</title>
-  <meta name="description" content="Un pequeño libro de sueños, lugares y experiencias que Isa y Andrés quieren compartir.">
+  <meta name="theme-color" content="#fff7e8">
+  <title>El mapa del amor I &amp; A</title>
+  <meta name="description" content="Un mapa de sueños, aventuras y locuras para Isa, de parte de su loco Andrés.">
   <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
-  <div class="paper-grain"></div>
-  <header class="topbar">
-    <a class="brand" href="#inicio">I <span>✦</span> A</a>
-    <nav aria-label="Navegación principal">
-      <a href="#mapa">El mapa</a>
-      <a href="#aventuras">Aventuras</a>
-      <a href="#pequenos">Pequeños planes</a>
-      <a href="#notas">Notas</a>
-    </nav>
+  <div class="progress" id="progress"></div>
+  <div class="flower-rain" id="flowerRain" aria-hidden="true"></div>
+  <header class="hero" id="inicio">
+    <div class="moon">☾</div>
+    <p class="eyebrow">UN UNIVERSO PARA DOS</p>
+    <h1>El mapa del amor <span>I &amp; A</span></h1>
+    <p class="subtitle">Isa, este mapa no tiene un destino final… porque contigo siempre se me ocurren nuevos caminos.</p>
+    <a class="primary-link" href="#nuestros-suenos">Comenzar nuestra aventura <span>♡</span></a>
+    <div class="scroll-note">DESLIZA, MI AMOR ↓</div>
   </header>
 
   <main>
-    <section class="cover" id="inicio">
-      <div class="cover-stars" aria-hidden="true">✦　·　✧　　　·　✦</div>
-      <p class="eyebrow">UN LIBRO QUE TODAVÍA SE ESTÁ ESCRIBIENDO</p>
-      <h1>El mapa de<br><em>nuestros quizá</em></h1>
-      <p class="subtitle">Un lugar para guardar los sitios que Isa sueña conocer,<br>las cosas que quiere vivir y las aventuras que imaginamos juntos.</p>
-      <div class="cover-names">ISA <span>♥</span> ANDRÉS</div>
-      <a class="discover" href="#dedicatoria">Abrir el libro <span>↓</span></a>
-      <div class="cover-footer"><span>EDICIÓN DE DOS</span><span>CAPÍTULO 01 · SIN FECHA DE FINAL</span></div>
+    <section class="intro reveal">
+      <p class="eyebrow">PARA MI PERSONA FAVORITA</p>
+      <h2>Mi querida Isa,</h2>
+      <p>Este pequeño rincón lo hice pensando en todas esas cosas que quiero vivir contigo: los lugares que nos esperan, las experiencias que todavía no conocemos y las locuras que seguramente terminaremos haciendo.</p>
+      <p>No quiero que sea solo una lista de planes. Quiero que sea una colección de promesas, risas y recuerdos que iremos construyendo a nuestro ritmo. Y sí, amor, algunas aventuras serán idea tuya… y otras de tu loco Andrés. 🤎</p>
     </section>
 
-    <section class="dedication section" id="dedicatoria">
-      <div class="chapter-label">ANTES DE COMENZAR · 01</div>
-      <div class="dedication-card">
-        <div class="small-flower">✿</div>
-        <h2>Para Isa</h2>
-        <p class="dedication-text">Este no es un libro de promesas imposibles ni de planes que tengan que cumplirse deprisa. Es un pequeño mapa de cosas que te hacen ilusión, de lugares que nombraste con ganas y de momentos que sería bonito compartir.</p>
-        <p class="dedication-text">Algunas páginas nacieron de tus palabras; otras, de nuestras conversaciones y de las ideas locas de Andrés. Las iremos llenando a nuestro ritmo, con fotografías, fechas, risas y recuerdos de verdad.</p>
-        <p class="signature">Con cariño, tu Andrés. <span>♥</span></p>
+    <section id="nuestros-suenos" class="section reveal">
+      <p class="eyebrow">CAPÍTULO I</p>
+      <h2>El mundo nos está esperando 🌍</h2>
+      <p class="section-lead">Hay lugares que quiero conocer contigo y paisajes que seguro serán más bonitos cuando los miremos juntos.</p>
+      <div class="cards">
+        <article class="card"><span class="emoji">🇬🇷</span><h3>Santorini, Grecia</h3><p>Caminar por sus callecitas blancas, mirar el mar y guardar un atardecer solo nuestro.</p></article>
+        <article class="card"><span class="emoji">✈️</span><h3>Un mundo por recorrer</h3><p>Viajar, descubrir culturas, probar sabores nuevos y llenar el pasaporte de historias.</p></article>
+        <article class="card"><span class="emoji">🗣️</span><h3>Aprender y descubrir</h3><p>Aprender idiomas, conocer personas y escuchar historias que nos hagan ver el mundo distinto.</p></article>
       </div>
     </section>
 
-    <section class="section" id="mapa">
-      <div class="chapter-label">CAPÍTULO I · LUGARES QUE NOS LLAMAN</div>
-      <div class="section-heading">
-        <div><p class="eyebrow">EL MUNDO ES GRANDE</p><h2>El mapa de Isa</h2></div>
-        <p class="section-intro">Hay destinos que ya tienen nombre. Los demás los iremos descubriendo por el camino.</p>
-      </div>
-
-      <article class="destination featured">
-        <div class="destination-art santorini" role="img" aria-label="Ilustración de casas blancas y cúpulas azules junto al mar"></div>
-        <div class="destination-copy">
-          <span class="tag">ISA LO DIJO · SUEÑO POR CUMPLIR</span>
-          <h3>Santorini, Grecia</h3>
-          <p>«Quiero ir a Santorini». También dijiste que sueñas con ir. Así que este destino ya tiene un lugar reservado en nuestro mapa.</p>
-          <label class="checkline"><input type="checkbox" data-id="santorini"> <span>Un día, mirar ese mar juntos</span></label>
-        </div>
-      </article>
-
-      <div class="wish-grid">
-        <article class="wish-card">
-          <div class="mini-art globe">◎</div>
-          <span class="tag">ISA LO DIJO</span>
-          <h3>Recorrer el mundo</h3>
-          <p>Viajar mucho, y si se puede, conocer el mundo sin ponerle límites al mapa.</p>
-          <label class="checkline"><input type="checkbox" data-id="mundo"> <span>Elegir nuestro próximo destino</span></label>
-        </article>
-        <article class="wish-card">
-          <div class="mini-art languages">Aa</div>
-          <span class="tag">ISA LO DIJO</span>
-          <h3>Otros idiomas, otras personas</h3>
-          <p>Conocer personas nuevas, escuchar otras lenguas y descubrir maneras distintas de vivir.</p>
-          <label class="checkline"><input type="checkbox" data-id="idiomas"> <span>Aprender una frase en otro idioma</span></label>
-        </article>
-        <article class="wish-card">
-          <div class="mini-art stadium">✦</div>
-          <span class="tag">EL CAPRICHO DIVERTIDO</span>
-          <h3>Ver a Bellingham</h3>
-          <p>Conocer a Jude Bellingham. Y si no se puede conocerlo, al menos verlo jugar en vivo. ¡Este deseo merece su propia página!</p>
-          <label class="checkline"><input type="checkbox" data-id="bellingham"> <span>Ver un partido en directo</span></label>
-        </article>
+    <section class="section warm reveal">
+      <p class="eyebrow">CAPÍTULO II</p>
+      <h2>Planes sencillos que serán inolvidables 🍦</h2>
+      <div class="wish-list">
+        <label><input type="checkbox"> Comer helado y terminar bailando, aunque no haya música.</label>
+        <label><input type="checkbox"> Ir al cine y después debatir cuál de los dos eligió la mejor película.</label>
+        <label><input type="checkbox"> Pasar un día junto al mar y olvidarnos un rato del reloj.</label>
+        <label><input type="checkbox"> Alquilar o encontrar una casita cerca de la playa, ver una película y después correr al mar.</label>
+        <label><input type="checkbox"> Cocinar juntos, inventar una receta y fingir que todo salió según el plan.</label>
       </div>
     </section>
 
-    <section class="section tinted" id="aventuras">
-      <div class="chapter-label">CAPÍTULO II · COSAS QUE QUEREMOS VIVIR</div>
-      <div class="section-heading">
-        <div><p class="eyebrow">NO TODO CABE EN UNA MALETA</p><h2>Aventuras de dos</h2></div>
-        <p class="section-intro">Los viajes importan, pero también esos planes sencillos que terminan siendo los favoritos.</p>
-      </div>
-      <div class="adventure-list">
-        <article class="adventure">
-          <span class="number">01</span><div><h3>Helado y después, bailar</h3><p>Lo dijiste tú: después de un helado, salir a bailar. Andrés promete intentarlo… aunque sus pies tengan opiniones propias.</p></div><label class="round-check"><input type="checkbox" data-id="helado-baile"><span>✓</span></label>
-        </article>
-        <article class="adventure">
-          <span class="number">02</span><div><h3>Una tarde de cine</h3><p>Elegir una película, compartir algo rico y discutir después cuál de los dos tenía razón sobre el final.</p></div><label class="round-check"><input type="checkbox" data-id="cine"><span>✓</span></label>
-        </article>
-        <article class="adventure">
-          <span class="number">03</span><div><h3>Un día de playa</h3><p>Sol, mar y tiempo sin afán. También está ese sueño que contaste: una casa cerca de la playa, una película juntos y luego salir al mar.</p></div><label class="round-check"><input type="checkbox" data-id="playa"><span>✓</span></label>
-        </article>
-        <article class="adventure">
-          <span class="number">04</span><div><h3>Salir a comer y descubrir sabores</h3><p>Probar algo nuevo, compartir platos y guardar una lista de lugares a los que queramos volver.</p></div><label class="round-check"><input type="checkbox" data-id="comer"><span>✓</span></label>
-        </article>
-        <article class="adventure">
-          <span class="number">05</span><div><h3>Conocernos en cada capítulo</h3><p>Hablar de todo, compartir experiencias y seguir descubriendo esas pequeñas cosas que todavía no sabemos el uno del otro.</p></div><label class="round-check"><input type="checkbox" data-id="conocernos"><span>✓</span></label>
-        </article>
-      </div>
-    </section>
-
-    <section class="section" id="pequenos">
-      <div class="chapter-label">CAPÍTULO III · SUEÑOS QUE TAMBIÉN SON CAMINOS</div>
-      <div class="section-heading">
-        <div><p class="eyebrow">LO QUE TE ILUSIONA</p><h2>Tu mundo, Isa</h2></div>
-        <p class="section-intro">No todos los sueños son destinos. Algunos empiezan con aprender, crear o preparar algo con las propias manos.</p>
-      </div>
-      <div class="chef-panel">
-        <div class="chef-illustration"><span>♡</span><div>✿</div></div>
+    <section class="section reveal">
+      <p class="eyebrow">CAPÍTULO III</p>
+      <h2>Una promesa futbolera ⚽</h2>
+      <div class="football-card">
+        <div class="football">⚽</div>
         <div>
-          <span class="tag">ISA LO DIJO · PROYECTO PERSONAL</span>
-          <h3>La cocina y el arte de los postres</h3>
-          <p>Te gustaría estudiar algo relacionado con ser chef. Dijiste que te gusta cocinar, preparar postres y consentir a tu pareja. Ojalá algún día podamos probar una receta tuya recién salida de la cocina.</p>
-          <label class="checkline"><input type="checkbox" data-id="chef"> <span>Preparar juntos una receta nueva</span></label>
+          <h3>Conocer a Jude Bellingham</h3>
+          <p>Isa, esto queda oficialmente anotado: <strong>te voy a llevar a conocer a Jude Bellingham</strong>. No sé todavía cómo, cuándo ni qué estrategia tendremos que inventar… pero se va a hacer.</p>
+          <p class="small-joke">Aunque tenga que aprender inglés, practicar mi mejor cara de representante y vender empanadas para financiar la misión. Yo no quería presión, pero ya hice esta promesa. 😂</p>
+          <p class="signature">Atentamente: tu loco, que cumple lo que promete (y ahora no puede echarse para atrás).</p>
         </div>
       </div>
     </section>
 
-    <section class="section symbols">
-      <div class="chapter-label">INTERLUDIO · NUESTRO PEQUEÑO UNIVERSO</div>
-      <h2>Detalles que ya tienen historia</h2>
+    <section class="section crazy reveal" id="locuras">
+      <p class="eyebrow">CAPÍTULO IV · ADVERTENCIA: IDEAS DE TU LOCO</p>
+      <h2>Cosas locas por hacer con tu loco 🤪</h2>
+      <p class="section-lead">Isa, prepara el valor, la risa y, por si acaso, una muda de ropa. Algunas ideas pueden terminar en gritos… ¡pero de emoción!</p>
+      <div class="cards">
+        <article class="card adventure"><span class="emoji">🌊</span><h3>Cita en una cascada</h3><p>Escaparnos a una cascada, disfrutar del paisaje, mojarnos los pies y tener una cita diferente, de esas que parecen sacadas de una película.</p></article>
+        <article class="card adventure"><span class="emoji">🪂</span><h3>Salto bungee en pareja</h3><p>Contar hasta tres, tomarnos de la mano y saltar juntos. Si uno grita más duro, el otro tiene prohibido burlarse… bueno, solo un poquito.</p></article>
+        <article class="card adventure"><span class="emoji">🧗</span><h3>Retos de altura</h3><p>Probar canopy, puentes colgantes, escalada o una vía ferrata con guías y equipo adecuado.</p></article>
+        <article class="card adventure"><span class="emoji">🚣</span><h3>Rafting juntos</h3><p>Enfrentar rápidos, remar en equipo y descubrir quién da las instrucciones y quién solo grita “¡AGÁRRATE!”.</p></article>
+        <article class="card adventure"><span class="emoji">🏎️</span><h3>Adrenalina sobre ruedas</h3><p>Competir en karts y descubrir quién tiene espíritu de piloto. La revancha queda incluida.</p></article>
+        <article class="card adventure"><span class="emoji">🎢</span><h3>Un día de juegos extremos</h3><p>Montañas rusas, tirolesas, columpios gigantes y todas esas atracciones que nos hagan reír y abrazarnos más fuerte.</p></article>
+      </div>
+      <p class="safety-note">Las aventuras extremas serán siempre con operadores autorizados, equipo de seguridad y respetando nuestros límites. La idea es vivir emoción, no convertirnos en noticia. 🤎</p>
+    </section>
+
+    <section class="section warm reveal">
+      <p class="eyebrow">CAPÍTULO V</p>
+      <h2>También quiero acompañarte en tus sueños 👩‍🍳</h2>
+      <p>Quiero verte aprender, cocinar, preparar postres y dedicarte a eso que te ilusiona. Y quiero estar ahí para probar tus creaciones, incluso cuando me uses de catador oficial.</p>
+      <div class="wish-list">
+        <label><input type="checkbox"> Preparar una receta nueva juntos.</label>
+        <label><input type="checkbox"> Hacer un postre que ninguno haya probado.</label>
+        <label><input type="checkbox"> Organizar una cena hecha por nosotros.</label>
+        <label><input type="checkbox"> Celebrar cada pequeño logro de tus proyectos.</label>
+      </div>
+    </section>
+
+    <section class="section symbols reveal">
+      <p class="eyebrow">CAPÍTULO VI</p>
+      <h2>Nuestro pequeño lenguaje secreto</h2>
       <div class="symbol-grid">
-        <div><span>🍫</span><h3>Chocolate</h3><p>Un dulce recordatorio de esos detalles que hacen sonreír.</p></div>
-        <div><span>🐧</span><h3>Pingüinos</h3><p>Un símbolo de compañía, ternura y nuestras bromas.</p></div>
-        <div><span>🐌</span><h3>A pasito de caracol</h3><p>Porque algunas cosas bonitas no necesitan correr.</p></div>
-        <div><span>🌻</span><h3>Girasoles</h3><p>Un poquito de luz para los días grises.</p></div>
+        <div><span>🍫</span><h3>Chocolate</h3><p>Porque tú haces más dulce hasta el día más común.</p></div>
+        <div><span>🐧</span><h3>Pingüinos</h3><p>Porque quiero caminar a tu lado, incluso en los días fríos.</p></div>
+        <div><span>🐌</span><h3>Caracol</h3><p>Porque a pasito de caracol también se llega a la luna.</p></div>
+        <div><span>🌻</span><h3>Girasoles</h3><p>Porque siempre quiero que encuentres luz, incluso después de los días nublados.</p></div>
+        <div><span>🌙</span><h3>La luna</h3><p>Porque hay cosas bonitas que podemos compartir aun mirando desde lugares distintos.</p></div>
       </div>
     </section>
 
-    <section class="section notes-section" id="notas">
-      <div class="chapter-label">CAPÍTULO IV · PÁGINAS EN BLANCO</div>
-      <div class="section-heading">
-        <div><p class="eyebrow">ESTO LO ESCRIBIMOS NOSOTROS</p><h2>Notas para el futuro</h2></div>
-        <p class="section-intro">Añade una idea, un lugar o un recuerdo. Esta página puede crecer con ustedes.</p>
-      </div>
-      <div class="note-form">
-        <label for="noteTitle">¿Qué queremos guardar?</label>
-        <input id="noteTitle" type="text" maxlength="70" placeholder="Un lugar, un plan, una pequeña locura…">
-        <label for="noteBody">Un detalle para no olvidarlo</label>
-        <textarea id="noteBody" rows="3" maxlength="240" placeholder="Escribe aquí por qué queremos hacerlo…"></textarea>
-        <button id="addNote">Guardar en nuestro libro</button>
-        <p class="privacy-hint">Las notas y los checks se guardan en este navegador, en este dispositivo.</p>
-      </div>
-      <div id="notesList" class="notes-list" aria-live="polite"></div>
-    </section>
-
-    <section class="closing">
-      <div class="closing-star">✦</div>
-      <p class="eyebrow">Y ESTO APENAS COMIENZA</p>
-      <h2>Que nunca nos falten<br><em>lugares por descubrir</em></h2>
-      <p>Ni motivos para reír en el camino.</p>
-      <div class="closing-sign">Isa & Andrés <span>♥</span></div>
+    <section class="finale reveal">
+      <div class="final-flower">🌻</div>
+      <p class="eyebrow">SIN DESTINO FINAL</p>
+      <h2>Y esto apenas comienza, mi amor.</h2>
+      <p>Isa, no sé cuántas aventuras nos esperan ni cuántos lugares llegaremos a conocer. Pero sí sé que quiero seguir inventando planes contigo, desde los más tranquilos hasta los más disparatados.</p>
+      <p>Que este mapa crezca con nosotros. Que nunca nos falten motivos para reír, lugares por descubrir y sueños por cumplir.</p>
+      <p class="love-sign">Con amor,<br><strong>tu loco Andrés</strong> ♡</p>
+      <a href="#inicio" class="top-link">Volver al comienzo ↑</a>
     </section>
   </main>
-  <footer><span>HECHO CON CARIÑO</span><span>EL MAPA DE NUESTROS QUIZÁ · ISA & ANDRÉS</span></footer>
-  <script src="script.js"></script>
+  <footer>HECHO CON AMOR · ISA &amp; ANDRÉS · I &amp; A</footer>
 </body>
 </html>
